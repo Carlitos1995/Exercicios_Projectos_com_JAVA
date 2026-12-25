@@ -1,0 +1,25 @@
+ // ESCREVER NO FICHEIRO
+        String [] faculdadeDEciencias = {"Ciencia Da Computacao","Engenharia Geografia","Fisica","Geofisica","Geologia","Matematica","Meteorologia","Quimica"};
+        FileOutputStream f = new FileOutputStream ("C:\\Users\\hp\\Documents\\NetBeansProjects\\P-POO\\src\\Ficheiros\\Faculdade\\Fciencia.txt");
+        ObjectOutputStream esqO = new ObjectOutputStream(f);
+        
+        esqO.writeObject(faculdadeDEciencias);
+        esqO.close();
+
+
+String [] faculdadeDEciencias = {"Ciencia Da Computacao","Engenharia Geografia","Fisica","Geofisica","Geologia","Matematica","Meteorologia","Quimica"};
+        FileOutputStream Efc = new FileOutputStream ("C:\\Users\\hp\\Documents\\NetBeansProjects\\P-POO\\src\\Ficheiros\\Faculdade\\Fciencia.txt");
+        ObjectOutputStream esqO = new ObjectOutputStream(Efc);
+        
+        esqO.writeObject(faculdadeDEciencias);
+        esqO.close();
+        
+        //LER OBEJECTO DO FICHEIRO
+        FileInputStream Lfc = new FileInputStream("C:\\Users\\hp\\Documents\\NetBeansProjects\\P-POO\\src\\Ficheiros\\Faculdade\\Fciencia.txt");
+        ObjectInputStream ob = new ObjectInputStream(Lfc);
+        
+        String[] FC = (String[]) ob.readObject();
+        ob.close();
+        
+        System.out.println(Arrays.toString(FC));
+    }
